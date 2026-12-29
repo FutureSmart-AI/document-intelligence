@@ -20,6 +20,10 @@ capabilities through APIs.
 
 Open source · Apache-2.0 · Self-hostable · API accessible
 
+**Demo (26 seconds)** — Define invoice fields, upload PDFs, then ask which invoices are due in July and check the sources.
+
+https://github.com/user-attachments/assets/02fa5d3e-268b-4082-a3eb-e0c78cafd98c
+
 ## What you can do
 
 **Structured data extraction.** Define fields with their types and descriptions,
